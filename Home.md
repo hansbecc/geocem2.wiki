@@ -1,8 +1,8 @@
 ## Wiki Pages
-. [Themming GeoCEM](https://github.com/hansbecc/geocem/wiki/Themming-GeoCEM)
+. [Themming GeoCEM](https://github.com/hansbecc/geocem2/wiki/Themming-GeoCEM)
 
-. [Docker commands](https://github.com/hansbecc/geocem/wiki/Docker-commands)
+. [Docker commands](https://github.com/hansbecc/geocem2/wiki/Docker-commands)
 
-. [Contribuiting Guilines](https://github.com/hansbecc/geocem/wiki/Contribuiting-Guidelines)
+. [Contribuiting Guilines](https://github.com/hansbecc/geocem2/wiki/Contribuiting-Guidelines)
 
 
