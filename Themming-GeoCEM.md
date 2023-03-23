@@ -1,6 +1,6 @@
 #### Changing templates html, css and images
 
-Step 1. Get into de porject GeoCEM2.
+**Step 1.** Get into de porject GeoCEM2.
 ```bash
    su geonode
 ```
@@ -8,7 +8,7 @@ write the password
 ```bash
    cd /opt/geonode_custom/geocem2/
 ```
-Step 2: Create a directory with name snippets:
+**Step 2.** Create a directory with name snippets:
 ```bash
    mkdir /opt/geonode_custom/geocem2/src/geocem2/templates/geonode-mapstore-client/snippets
 ```
@@ -26,7 +26,7 @@ inside this directory some templates could be create (the original templates of 
   - menu_item_compact.html
   - search_bar.html
 
-Step 3. Create and edit file for example footer.html:
+**Step 3.** Create and edit template file, for example, footer.html:
 ```bash
    {% load static %}
    {% block extra_style %}
@@ -80,13 +80,13 @@ Step 3. Create and edit file for example footer.html:
 --->
 ```
 
-Step 4. Create the directory iwth name snippets in the Docker container geocem2:
+**Step 4.** Create the directory iwth name snippets in the Docker container geocem2:
 ```bash
    docker exec -it django4geocem /bin/bash
    mkdir geocem2/templates/geonode-mapstore-client/snippets
 ```
 
-Step 5. Copy the file edited into the container of django4geocem2:
+**Step 5.** Copy the file edited into the container of django4geocem2:
 For example, to copy the file of html in templates directory:
 ```bash
    docker cp "src/geocem2/templates/geonode-mapstore-client/snippets/brand_navbar.html" django4geocem2:"/usr/src/geocem2/geocem2/templates/geonode-mapstore-client/snippets/"
